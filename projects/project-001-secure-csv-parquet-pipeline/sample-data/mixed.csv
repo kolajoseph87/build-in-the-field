@@ -1,0 +1,5 @@
+ Patient ID ,VISIT_DATE,total cost,facility-id,record_owner
+P-1001,2026-08-01,550.00,HOUSTON-01,Billing
+P-1002,not-a-date,720.50,HOUSTON-01,Billing
+,2026-08-02,300.00,HOUSTON-02,Billing
+P-1004,2026-08-02,900.00,HOUSTON-02,Billing
