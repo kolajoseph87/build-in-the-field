@@ -10,7 +10,7 @@ A healthcare AppSec and data-security portfolio project for a fictional organiza
 
 ## Current status
 
-The local pipeline is complete and tested. It makes no Azure calls and creates no Azure resources. GitHub security checks are included. The next stage is a reviewed deployment to a live non-production Azure subscription.
+The local and live Azure pipeline is complete and tested. The non-production deployment uses Azure Functions Flex Consumption, ADLS Gen2, Event Grid, managed identity, and Application Insights. Live validation used only synthetic data and confirmed quarantine, partitioned Parquet output, privacy-safe evidence, and duplicate protection.
 
 ## Security behavior
 
