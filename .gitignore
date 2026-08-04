@@ -9,3 +9,4 @@
 **/.env
 **/local.settings.json
 **/.azure/
+projects/project-001-secure-csv-parquet-pipeline/infra/main.json
