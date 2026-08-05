@@ -85,3 +85,7 @@ The reviewed Azure stage will use:
 ## Privacy notice
 
 All sample records are fictional. Never place real PHI, PII, payment data, production files, credentials, tenant IDs, subscription IDs, access tokens, or private keys in Git.
+
+## Training study guide
+
+[Open the complete beginner-friendly study guide](STUDY-GUIDE.md)
