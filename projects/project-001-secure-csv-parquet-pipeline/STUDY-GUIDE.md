@@ -2,9 +2,12 @@
 
 ## Project 001 Study Guide: Secure CSV-to-Parquet Pipeline
 
-**Program:** 100 Secure AI, Cloud, and Data Engineering Projects  
-**Audience:** Beginners, engineers, security teams, data teams, and instructors  
-**Lab type:** Local Python lab plus a live, non-production Azure lab  
+**Program:** 100 Secure AI, Cloud, and Data Engineering Projects
+
+**Audience:** Beginners, engineers, security teams, data teams, and instructors
+
+**Lab type:** Local Python lab plus a live, non-production Azure lab
+
 **Data rule:** Use only the fake sample data included with the project
 
 ---
